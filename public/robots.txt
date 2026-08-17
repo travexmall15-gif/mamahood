@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Sitemap (update domain after launch)
+Sitemap: https://mamahood.co.tz/sitemap.xml
